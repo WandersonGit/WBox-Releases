@@ -1,3 +1,18 @@
+## W.Box 1.0.32 — Programar Carga Expressive
+
+- Sete dias da semana com data numérica e cores originais; opção Hoje preservada.
+- Dados da carga agrupados; sugestões existentes preservadas.
+- Caixas enviadas em cards compactos, quantidade digitável e controles +/−.
+- Adicionar caixa abre o seletor diretamente, sem criar linha ao cancelar.
+- Seletor Bento em duas colunas, com cores cadastradas, ondas e seleção imediata.
+- Produtos esperados utilizam o mesmo seletor e mantêm opção de limpar.
+- Seções opcionais com acabamento Expressive e temas claro/OLED.
+- Testes de datas na virada de ano, layout e seleção; armazenamento e lógica de agendamento preservados.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4032 (ARM64).
+
 ## W.Box 1.0.31 — Refinamentos Expressive
 
 - Duplicação de paletes vazios restaurada: toque para confirmar uma cópia, toque prolongado para selecionar múltiplas.
