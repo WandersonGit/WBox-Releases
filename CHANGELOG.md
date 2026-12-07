@@ -1,3 +1,15 @@
+## W.Box 1.0.29 — Histórico Expressive
+
+- Empilhar/Desempilhar agora é um ícone ao lado do seletor de fornecedores, liberando espaço vertical. A regra de agrupamento sequencial permanece intacta.
+- Detalhes de cargas salvas adotam os cards, fundos suaves, cores personalizadas e resumo geral Expressive da conferência ativa.
+- Histórico reorganizado: nome do fornecedor em destaque, placa e horário separados, indicadores compactos de paletes e caixas e todos os produtos visíveis.
+- Cabeçalhos de data exibem cargas, paletes e caixas do conjunto mostrado. Cores por dia, PDF diário, busca e seleção múltipla preservados.
+- Testes de formatação e layout do histórico em larguras compactas e temas claro/OLED.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4029 (ARM64).
+
 ## W.Box 1.0.28 — Empilhamento e digitação
 
 - Nova Carga: foco e controladores preservados durante a digitação, com sugestões de placas processadas após uma breve pausa.
