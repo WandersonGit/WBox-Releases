@@ -1,3 +1,16 @@
+## W.Box 1.0.28 — Empilhamento e digitação
+
+- Nova Carga: foco e controladores preservados durante a digitação, com sugestões de placas processadas após uma breve pausa.
+- Botão Empilhar/Desempilhar na conferência: agrupa apenas paletes consecutivos idênticos, sem alterar seus registros.
+- Um palete diferente (inclusive de outro fornecedor) interrompe a pilha. Exemplo: 45, 45, 42, 45, 45 resulta em três cards.
+- Pilhas expansíveis com quantidade por palete e total agrupado. Ações individuais continuam disponíveis ao expandir.
+- Resumo, relatórios, histórico e backups continuam utilizando todos os paletes originais.
+- Testes de regressão para ordem, diferenças, totais e integridade dos registros.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4028 (ARM64).
+
 ## W.Box 1.0.27 — Estabilidade e múltiplos fornecedores
 
 - A tela Atualizações, a página Sobre e a tela inicial consultam a versão real instalada no Android.
