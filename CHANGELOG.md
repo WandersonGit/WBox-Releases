@@ -1,3 +1,16 @@
+## W.Box 1.0.30 — Edição de cargas e paletes vazios
+
+- Cargas salvas abrem com empilhamento sequencial ativado e opção de desempilhar.
+- Editar carga abre a conferência completa em um rascunho independente; confirmar salva sobre o registro original, preservando data, motorista e demais metadados.
+- Aviso vermelho Carga editada com exclamação no resumo geral, persistente no histórico e nos backups.
+- Resumo por produto em uma linha, com ajuste de largura ou rolagem horizontal para textos muito extensos.
+- Paletes vazios com cards Expressive, controles + e − e cópia múltipla, nas cargas salvas e na conferência.
+- Testes de isolamento da edição (inclusive das cores), persistência e layout compacto.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4030 (ARM64).
+
 ## W.Box 1.0.29 — Histórico Expressive
 
 - Empilhar/Desempilhar agora é um ícone ao lado do seletor de fornecedores, liberando espaço vertical. A regra de agrupamento sequencial permanece intacta.
