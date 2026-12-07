@@ -1,3 +1,17 @@
+## W.Box 1.0.31 — Refinamentos Expressive
+
+- Duplicação de paletes vazios restaurada: toque para confirmar uma cópia, toque prolongado para selecionar múltiplas.
+- Controles + e − habilitados somente no editor de carga salva; agrupamentos consecutivos de vazios preservam fornecedor e ordem.
+- Resumo geral das cargas salvas abre expandido, mantendo os níveis de recolhimento.
+- Etiquetas de caixas compactas nos cards de paletes, sem ocupar toda a largura.
+- Confirmação de alterações no padrão Expressive, com fundo desfocado e degradês originais.
+- Ações Adicionar peso médio e Editar carga em dois cards Bento lado a lado, com ondas e ícones.
+- Testes de regressão de duplicação, controles, etiquetas e ações em tela estreita, com identificação direta dos botões.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4031 (ARM64).
+
 ## W.Box 1.0.30 — Edição de cargas e paletes vazios
 
 - Cargas salvas abrem com empilhamento sequencial ativado e opção de desempilhar.
