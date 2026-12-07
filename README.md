@@ -8,7 +8,7 @@ Aplicativo Android para conferência de recebimentos, paletes, caixas, fornecedo
 
 [Baixar versões oficiais](https://github.com/WandersonGit/WBox-Releases/releases)
 
-A versão 1.0.17 é um pré-lançamento de teste para dispositivos Android ARM64. O WBox Scan utiliza reconhecimento local de texto. Revise sempre os dados sugeridos antes de salvar uma conferência.
+
 
 Faça um backup dos seus dados antes de atualizar. Não desinstale versões existentes para contornar erros de assinatura.
 
@@ -26,3 +26,12 @@ Faça um backup dos seus dados antes de atualizar. Não desinstale versões exis
 Aplicativo gratuito para uso. Código-fonte proprietário, não disponibilizado neste repositório. Este repositório contém apenas documentação e arquivos de distribuição. Não é um projeto de código aberto.
 
 Desenvolvimento: Wanderson Alves.
+
+<!-- WBOX_LATEST_BEGIN -->
+## Versao atual
+
+- **W.Box 1.0.26 (build 4026)**
+- [Baixar APK Android ARM64](https://github.com/WandersonGit/WBox-Releases/releases/tag/v1.0.26)
+- [Todas as versoes](https://github.com/WandersonGit/WBox-Releases/releases)
+
+<!-- WBOX_LATEST_END -->
