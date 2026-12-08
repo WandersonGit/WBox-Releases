@@ -1,3 +1,15 @@
+## W.Box 1.0.37 — Cadastro de veículos
+
+- Rolagem vertical contínua, ordenação alfabética permanente e filtros combináveis por formato, empresa, veículo e carroceria.
+- Tipos de veículo e carroceria nativos; empresa, marca, modelo, motorista e cor.
+- Foto opcional da câmera ou galeria, compactada em JPEG de até 12 KiB e armazenada junto ao cadastro para backup local.
+- Cadastros anteriores mantidos sem classificação inventada. A nuvem mantém seu limite existente de 750 KiB compactados.
+- Interface Expressive, temas claro e escuro, funções anteriores e atualizador preservados.
+
+Instale sobre a versão anterior e faça backup antes de atualizar.
+
+Build Android: 4037 (ARM64).
+
 ## W.Box 1.0.36 — Placas e veículos Expressive
 
 - Lista vertical compacta com indicadores, pesquisa, filtros por formato de placa, ordenação e paginação.
