@@ -1,3 +1,16 @@
+## W.Box 1.0.36 — Placas e veículos Expressive
+
+- Lista vertical compacta com indicadores, pesquisa, filtros por formato de placa, ordenação e paginação.
+- Diferenciação automática de placas Mercosul, antigas e outros formatos, sem alterar os dados originais.
+- Marca, modelo, cor, motorista, cadastro, edição, exclusão e backups preservados.
+- Corrige incompatibilidade de compilação Kotlin do atualizador integrado da versão 1.0.35, mantendo notificações e instalação interna.
+- Testes de formatos e filtros adicionados.
+- Validação dos filtros em telas estreitas com rolagem horizontal e teste de busca sem resultados.
+
+Instale sobre a versão anterior, sem desinstalar. Faça backup antes de atualizar.
+
+Build Android: 4036 (ARM64).
+
 ## W.Box 1.0.34 — Paletes Vazios Expressive
 
 - Corrige os controles + e − de paletes vazios durante a conferência ativa e preserva a edição de cargas salvas.
