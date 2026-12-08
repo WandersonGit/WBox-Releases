@@ -1,3 +1,14 @@
+## W.Box 1.0.34 — Paletes Vazios Expressive
+
+- Corrige os controles + e − de paletes vazios durante a conferência ativa e preserva a edição de cargas salvas.
+- Seletor de quantidade de 1 a 20, em quatro linhas de cinco, com ondas Expressive e cores do tipo de palete.
+- Mantém duplicação imediata por quantidade, cancelamento sem alterações, tipo e fornecedor originais, salvamento automático e comportamento do histórico.
+- Testes de regressão para conferência ativa e seletor de quantidades.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4034 (ARM64).
+
 ## W.Box 1.0.33 — Cadastro de Produtos Expressive
 
 - Lista compacta, pesquisa por nome/grupo/categoria e filtros horizontais com contadores reais.
