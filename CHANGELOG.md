@@ -1,3 +1,15 @@
+## W.Box 1.0.33 — Cadastro de Produtos Expressive
+
+- Lista compacta, pesquisa por nome/grupo/categoria e filtros horizontais com contadores reais.
+- Cadastro e edição em seções, seletores expansíveis de emoji e cor, categorias e botão de salvar fixo.
+- Classificação comercial offline com oito categorias, sugestão automática e escolha manual prioritária.
+- Campo opcional no JSON existente; produtos nativos, grupos, taras, calibres, unidades extras e histórico preservados.
+- Temas claro e escuro; testes de classificação, compatibilidade JSON e pesquisa/filtros.
+
+Faça backup antes de atualizar. Instale sobre a versão anterior, sem desinstalar.
+
+Build Android: 4033 (ARM64).
+
 ## W.Box 1.0.32 — Programar Carga Expressive
 
 - Sete dias da semana com data numérica e cores originais; opção Hoje preservada.
