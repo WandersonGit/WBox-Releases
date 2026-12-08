@@ -1,3 +1,16 @@
+## W.Box 1.0.38 — Conferência flexível
+
+- Arraste o seletor de caixa para acessar outras embalagens. Galão, bombona, tambor, balde, saco, fardo, garrafa, bandeja e outras opções nativas.
+- Cadastro rápido de embalagens com cor, emoji, unidade, capacidade e tara opcional; contagem de volumes separada da capacidade.
+- Memória local de caixa, embalagem, produto, unidade e capacidade; quantidade não reaproveitada. Ao aplicar cor, seleciona a embalagem.
+- Corrige a marcação Editado antes da finalização da carga.
+- Fotos de veículos permanecem no backup local e não são incluídas nos novos backups da nuvem. Restauração por placa preserva foto local.
+- Testes de compatibilidade de itens e proteção de fotos adicionados.
+
+Instale sobre a versão anterior. Faça backup local antes de atualizar.
+
+Build Android: 4038 (ARM64).
+
 ## W.Box 1.0.37 — Cadastro de veículos
 
 - Rolagem vertical contínua, ordenação alfabética permanente e filtros combináveis por formato, empresa, veículo e carroceria.
