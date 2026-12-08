@@ -1,3 +1,15 @@
+## W.Box 1.0.39 — Pesagem e conferência por fornecedor
+
+- Peso registrado com ícone de balança; pesagem isolada não marca carga editada.
+- Memória de produto, caixa, embalagem, unidade e capacidade por fornecedor, sem preencher quantidade.
+- Cópia da conferência inclui quantidade, capacidade e total de outras embalagens; peso por fornecedor quando informado.
+- Cadastro e pesquisa de CPF/CNPJ, com validação local e consulta pública de CNPJ preservada. CPF não é enviado à API de CNPJ.
+- Preserva marcações antigas de edição e cadastros existentes.
+
+Instale sobre a versão anterior e faça backup local antes de atualizar.
+
+Build Android: 4039 (ARM64).
+
 ## W.Box 1.0.38 — Conferência flexível
 
 - Arraste o seletor de caixa para acessar outras embalagens. Galão, bombona, tambor, balde, saco, fardo, garrafa, bandeja e outras opções nativas.
