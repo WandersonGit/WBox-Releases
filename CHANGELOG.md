@@ -1,3 +1,14 @@
+## W.Box 1.0.40 — Previsão durante a conferência
+
+- Botão + Previsão ao lado do fornecedor na conferência ativa; muda para Editar previsão quando há dados.
+- Reutiliza o formulário existente de caixas enviadas, paletes esperados e produtos esperados, sem criar agendamento.
+- Atualiza os comparativos existentes do Resumo Geral e salva o rascunho da carga; cancelar mantém a previsão anterior.
+- Sem alteração na estrutura dos dados, paletes conferidos ou vínculo de agendamento.
+
+Instale sobre a versão anterior e faça backup local antes de atualizar.
+
+Build Android: 4040 (ARM64).
+
 ## W.Box 1.0.39 — Pesagem e conferência por fornecedor
 
 - Peso registrado com ícone de balança; pesagem isolada não marca carga editada.
