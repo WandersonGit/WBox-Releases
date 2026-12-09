@@ -1,3 +1,15 @@
+## W.Box 1.0.41 — Histórico e caixas Expressive
+
+- Cargas Salvas: cópia direta do resumo completo por ícone discreto e detalhes expansíveis com tipos de caixa, quantidades e volumes separados.
+- Contagem do histórico separa caixas de embalagens medidas e sacos.
+- Cadastro de caixas com pesquisa, cartões Expressive baseados na cor cadastrada, curvas, contraste e ações compactas.
+- Formulário de criação e edição atualizado, com mais de 50 cores e escolha personalizada por código HEX.
+- Mantém a previsão de carga da versão anterior e os formatos de dados existentes.
+
+Instale sobre a versão anterior e faça backup local antes de atualizar.
+
+Build Android: 4041 (ARM64).
+
 ## W.Box 1.0.40 — Previsão durante a conferência
 
 - Botão + Previsão ao lado do fornecedor na conferência ativa; muda para Editar previsão quando há dados.
