@@ -1,3 +1,15 @@
+## W.Box 1.0.43 — Identidade visual dos cadastros
+
+- Banco de Dados: cartões com ondas, degradês vivos, efeito de vidro nos ícones, sombras coloridas e fundo orgânico da Home.
+- Paletas compartilhadas nas páginas de fornecedores, veículos, produtos e caixas, incluindo ações de cadastro e filtros aplicáveis.
+- Fornecedores: iniciais com vidro e acabamento em degradê, mantendo cores dos nomes, documentos e demais textos.
+- Ações da carga: novo acabamento de vidro em Adicionar peso médio e Editar carga, preservando as funções e cores.
+- Suporte aos temas claro e escuro, sem alterações no armazenamento ou consulta externa de placas.
+
+Faça backup antes de atualizar.
+
+Build Android: 4043 (ARM64).
+
 ## W.Box 1.0.42 — Fornecedores e edição de cargas
 
 - Nova Carga: botão + para cadastrar e selecionar fornecedor imediatamente, sem perder os campos preenchidos.
