@@ -1,3 +1,14 @@
+## W.Box 1.0.45 — Conferência e resumo de paletes
+
+- Produto, embalagem e quantidade na mesma linha dos paletes.
+- Resumo aberto com paletes de um produto, mistos e vazios.
+- Etiquetas coloridas das caixas na lista de cargas salvas.
+- Resumo para WhatsApp com negrito, título de caixas retornáveis em itálico e quantidades por proprietário e caixa.
+
+Faça backup antes de atualizar.
+
+Build Android: 4045 (ARM64).
+
 ## W.Box 1.0.44 — Propriedade das caixas
 
 - Seletor Brasnica, Fornecedor e Não identificado durante o lançamento de caixas, com o símbolo Brasnica.
