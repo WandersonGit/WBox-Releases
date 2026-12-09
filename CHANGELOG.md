@@ -1,3 +1,15 @@
+## W.Box 1.0.42 — Fornecedores e edição de cargas
+
+- Nova Carga: botão + para cadastrar e selecionar fornecedor imediatamente, sem perder os campos preenchidos.
+- Pesquisa de fornecedores sem limite artificial de 30 resultados; sugestões do histórico podem ser ocultadas sem excluir cargas.
+- CPF e CNPJ separados, opcionais, com formatação automática, validação e busca local de CPF ou consulta pública de CNPJ.
+- Corrige identificação de fornecedores com hífen no resumo, PDF e cópia; preserva fornecedores distintos e pesos médios ao renomear.
+- Sem consulta externa de placas. Preserva os formatos de dados e funcionalidades anteriores.
+
+Instale sobre a versão anterior e faça backup local antes de atualizar.
+
+Build Android: 4042 (ARM64).
+
 ## W.Box 1.0.41 — Histórico e caixas Expressive
 
 - Cargas Salvas: cópia direta do resumo completo por ícone discreto e detalhes expansíveis com tipos de caixa, quantidades e volumes separados.
