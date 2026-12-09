@@ -1,3 +1,15 @@
+## W.Box 1.0.44 — Propriedade das caixas
+
+- Seletor Brasnica, Fornecedor e Não identificado durante o lançamento de caixas, com o símbolo Brasnica.
+- Memória por fornecedor e tipo de caixa, opção de corrigir a identificação nos itens do palete.
+- Resumo da conferência e carga salva, PDF individual e diário, e texto copiado com controle de caixas retornáveis ao final.
+- Histórico com prévia de até três combinações recentes de tipo/proprietário e respectivas quantidades, sempre visível; excedentes sinalizados com +N.
+- Registros antigos permanecem sem proprietário atribuído. Embalagens descartáveis e medidas ficam fora do controle.
+
+Faça backup antes de atualizar.
+
+Build Android: 4044 (ARM64).
+
 ## W.Box 1.0.43 — Identidade visual dos cadastros
 
 - Banco de Dados: cartões com ondas, degradês vivos, efeito de vidro nos ícones, sombras coloridas e fundo orgânico da Home.
