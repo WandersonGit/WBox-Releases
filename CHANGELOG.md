@@ -1,3 +1,11 @@
+## W.Box 1.0.46
+
+- Cadastre sua empresa e seu logo em Banco de Dados → Fornecedores. As caixas retornáveis próprias usam essa identificação.
+- Toque na balança do palete para pesar todas as caixas ou uma quantidade parcial. A média líquida por caixa aparece no detalhamento por produto.
+- O catálogo de caixas mostra o lápis verde e a lixeira vermelha sobre o cartão com nome, tara e cor da caixa.
+
+Build Android: 4046 (ARM64).
+
 ## W.Box 1.0.45 — Conferência e resumo de paletes
 
 - Produto, embalagem e quantidade na mesma linha dos paletes.
