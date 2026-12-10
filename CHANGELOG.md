@@ -1,3 +1,15 @@
+## W.Box 1.0.47
+
+- Configure bandejas e cumbucas por produto e embalagem. O resumo distingue unidades avulsas e caixas recebidas.
+- Use “Trocar…” na pesagem para selecionar a caixa usada na balança. A tara e a média levam em conta a embalagem escolhida.
+- As caixas retornáveis são do fornecedor por padrão. As caixas próprias usam a identificação da empresa.
+- Toque na foto do veículo para ampliar.
+- Cargas Salvas mostra as três últimas embalagens em linhas compactas com proprietário e quantidade.
+- Compatibilidade com itens antigos sem regra de contagem configurada.
+- Duplicar um palete vazio preserva os dados originais.
+
+Build Android: 4047 (ARM64).
+
 ## W.Box 1.0.46
 
 - Cadastre sua empresa e seu logo em Banco de Dados → Fornecedores. As caixas retornáveis próprias usam essa identificação.
