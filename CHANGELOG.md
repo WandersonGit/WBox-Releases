@@ -1,3 +1,10 @@
+## W.Box 1.0.48
+
+- O botão Pesar no Resumo Geral abre a pesagem durante a conferência, inclusive com vários fornecedores.
+- No resumo dos paletes com um produto, a cor da embalagem cobre a linha inteira, do produto à quantidade.
+
+Build Android: 4048 (ARM64).
+
 ## W.Box 1.0.47
 
 - Configure bandejas e cumbucas por produto e embalagem. O resumo distingue unidades avulsas e caixas recebidas.
