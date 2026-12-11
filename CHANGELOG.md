@@ -1,3 +1,12 @@
+## W.Box 1.0.51
+
+- Documentos em Banco de Dados: leitura de listas pela câmera ou galeria, revisão com os cadastros e impressão em A4 paisagem.
+- Copiar texto inclui entradas de caixas próprias das cargas correspondentes à data e às placas.
+
+- Ajuste na compilação Android do leitor de documentos em português.
+
+Build Android: 4051 (ARM64).
+
 ## W.Box 1.0.50
 
 - Paletes mistos mostram os itens e quantidades de cada palete no resumo.
