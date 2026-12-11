@@ -1,3 +1,9 @@
+## W.Box 1.0.52
+
+- Documentos recompõe as linhas pela posição na foto e separa as cargas usando também a rota, o motorista e a quantidade. Uma placa ilegível pode ser completada na revisão.
+
+Build Android: 4052 (ARM64).
+
 ## W.Box 1.0.51
 
 - Documentos em Banco de Dados: leitura de listas pela câmera ou galeria, revisão com os cadastros e impressão em A4 paisagem.
