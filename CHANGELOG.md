@@ -1,3 +1,10 @@
+## W.Box 1.0.53
+
+- Documentos: laudo por carga e cópia formatada para WhatsApp.
+- Lista de cargas para impressão com novo cabeçalho, embalagens em linhas separadas e paginação.
+
+Build Android: 4053 (ARM64).
+
 ## W.Box 1.0.52
 
 - Documentos recompõe as linhas pela posição na foto e separa as cargas usando também a rota, o motorista e a quantidade. Uma placa ilegível pode ser completada na revisão.
