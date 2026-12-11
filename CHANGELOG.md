@@ -1,3 +1,10 @@
+## W.Box 1.0.50
+
+- Paletes mistos mostram os itens e quantidades de cada palete no resumo.
+- Totais compactos, pesagem por ícone e embalagens com as cores cadastradas.
+
+Build Android: 4050 (ARM64).
+
 ## W.Box 1.0.49
 
 - Resumo da carga com cards de paletes e caixas, separação dos paletes mistos e cores por embalagem.
