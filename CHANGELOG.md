@@ -1,3 +1,11 @@
+## W.Box 1.0.54
+
+- Documentos: aprovação individual com previsão de chegada dois dias após a data da lista e consulta da origem na Agenda.
+- Listas finalizadas disponíveis no dispositivo, inclusive listas distintas da mesma data.
+- Cards compactos, cópia para WhatsApp e regras de impressão de RETORNO e CEASA.
+
+Build Android: 4054 (ARM64).
+
 ## W.Box 1.0.53
 
 - Documentos: laudo por carga e cópia formatada para WhatsApp.
