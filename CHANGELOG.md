@@ -1,3 +1,11 @@
+## W.Box 1.0.55
+
+- Documentos e programações salvas com busca, ações rápidas e data numérica.
+- Último fornecedor por apelido e agendamento automático com laudo e fornecedor.
+- Retornos em vermelho, sem laudo e fora da cópia para WhatsApp. PDF preservado.
+
+Build Android: 4055 (ARM64).
+
 ## W.Box 1.0.54
 
 - Documentos: aprovação individual com previsão de chegada dois dias após a data da lista e consulta da origem na Agenda.
