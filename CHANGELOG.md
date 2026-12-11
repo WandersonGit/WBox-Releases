@@ -1,3 +1,10 @@
+## W.Box 1.0.49
+
+- Resumo da carga com cards de paletes e caixas, separação dos paletes mistos e cores por embalagem.
+- O detalhamento reúne quantidade e peso de cada embalagem por produto. A pesagem também fica no topo do resumo.
+
+Build Android: 4049 (ARM64).
+
 ## W.Box 1.0.48
 
 - O botão Pesar no Resumo Geral abre a pesagem durante a conferência, inclusive com vários fornecedores.
