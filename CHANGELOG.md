@@ -1,3 +1,11 @@
+## W.Box 1.0.57
+
+- Vidro simulado na tela inicial e nos cards de Documentos para reduzir o trabalho de renderização.
+- Construção de cards conforme a rolagem e atualização localizada durante a digitação.
+- Gravações de rascunho agrupadas, com envio das alterações pendentes ao sair da tela ou suspender o aplicativo.
+
+Build Android: 4057 (ARM64).
+
 ## W.Box 1.0.56
 
 - Acabamento de vidro na tela inicial, nos botões e nos cards de Documentos.
