@@ -1,3 +1,11 @@
+## W.Box 1.0.58
+
+- Documentos com cartões alternados, destaques para retornos e edição rápida de produto, motorista, placa, quantidade e embalagem.
+- Escanear, importar foto e importar PDF no rodapé.
+- Data atual em novas listas, com prioridade para a data do documento importado.
+
+Build Android: 4058 (ARM64).
+
 ## W.Box 1.0.57
 
 - Vidro simulado na tela inicial e nos cards de Documentos para reduzir o trabalho de renderização.
