@@ -1,3 +1,12 @@
+## W.Box 1.0.56
+
+- Acabamento de vidro na tela inicial, nos botões e nos cards de Documentos.
+- Nova Carga com atalhos para cancelar, consultar agendadas e criar.
+- Cargas canceladas ficam identificadas no PDF e fora da cópia, das pendências e dos novos agendamentos. Agendamentos existentes permanecem na Agenda.
+- Importação de listas em PDF com leitura por coluna para o modelo A4 do W.Box. Confira os dados reconhecidos antes de finalizar.
+
+Build Android: 4056 (ARM64).
+
 ## W.Box 1.0.55
 
 - Documentos e programações salvas com busca, ações rápidas e data numérica.
