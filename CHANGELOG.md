@@ -1,3 +1,12 @@
+## W.Box 1.0.59
+
+- Cabeçalhos integrados com as cores de cada seção e botão de voltar em vidro branco.
+- Pesquisa integrada em Cargas Salvas, Agenda, Fornecedores, Veículos, Produtos e Caixas.
+- Conferência com atalhos no mesmo vidro do Histórico, acesso ao fornecedor, previsão e empilhamento.
+- Documentos mostra o fornecedor e o apelido no card, com edição rápida nas listas em preparação.
+
+Build Android: 4059 (ARM64).
+
 ## W.Box 1.0.58
 
 - Documentos com cartões alternados, destaques para retornos e edição rápida de produto, motorista, placa, quantidade e embalagem.
