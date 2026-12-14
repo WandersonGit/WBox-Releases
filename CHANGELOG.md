@@ -1,3 +1,13 @@
+## W.Box 1.0.60
+
+- Caixas com cards compactos sem ondas, cores cadastradas e menu de edição e exclusão.
+- Mais espaço entre o cabeçalho da conferência e o primeiro palete.
+- Resumo com cores sólidas para PBR e descartáveis e linhas por cor da embalagem.
+- Toque no caminhão para consultar e copiar a placa. Os agendamentos pendentes ficam em Previsão.
+- Novas fotos de veículos com resolução maior e zoom ampliado. Para melhorar fotos antigas, anexe novamente a imagem original.
+
+Build Android: 4060 (ARM64).
+
 ## W.Box 1.0.59
 
 - Cabeçalhos integrados com as cores de cada seção e botão de voltar em vidro branco.
