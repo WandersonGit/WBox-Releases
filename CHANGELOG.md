@@ -1,3 +1,11 @@
+## W.Box 1.0.61
+
+- Documentos permite excluir uma rota da programação após confirmação, inclusive nos retornos e nas listas salvas.
+- Menu de situação com animação padrão, ícones e indicação da opção atual.
+- Os agendamentos existentes são mantidos e as rotas restantes conservam seus vínculos após a renumeração.
+
+Build Android: 4061 (ARM64).
+
 ## W.Box 1.0.60
 
 - Caixas com cards compactos sem ondas, cores cadastradas e menu de edição e exclusão.
