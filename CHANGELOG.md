@@ -1,3 +1,14 @@
+## W.Box 1.0.62
+
+- Conferência com até duas placas independentes do título, leitura pela câmera e cadastro de fornecedor na própria carga.
+- Miniaturas das placas no histórico, horário abaixo do caminhão e Obs em negrito no texto do WhatsApp.
+- Segure a etiqueta da caixa por dois segundos para trocar a embalagem de um item ou grupo. A opção Desfazer fica disponível por cinco segundos.
+- Seletores de produtos e caixas compartilhados com a Agenda, pesquisa e contraste automático.
+- Documentos com exclusão direta em todos os cards e ajustes no PDF para evitar redimensionar células vazias.
+- Complementos nas programações salvas por digitação, foto, PDF ou texto do WhatsApp. É possível copiar ou imprimir só os extras.
+
+Build Android: 4062 (ARM64).
+
 ## W.Box 1.0.61
 
 - Documentos permite excluir uma rota da programação após confirmação, inclusive nos retornos e nas listas salvas.
