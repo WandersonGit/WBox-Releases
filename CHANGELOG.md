@@ -1,3 +1,13 @@
+## W.Box 1.0.63
+
+- A lista vertical de caixas voltou à Conferência, inclusive para trocar a embalagem de vários paletes agrupados. A Agenda mantém seu próprio seletor.
+- O novo painel de placas permite copiar cada placa separadamente ou abrir a edição.
+- Escolha entre PBR, Descartável e Sem palete no novo seletor da Agenda.
+- Menus com efeito de vidro, animação curta e suporte aos temas claro e escuro.
+- Ao adicionar itens na Conferência, mantenha uma caixa pressionada para personalizar a cor.
+
+Build Android: 4063 (ARM64).
+
 ## W.Box 1.0.62
 
 - Conferência com até duas placas independentes do título, leitura pela câmera e cadastro de fornecedor na própria carga.
