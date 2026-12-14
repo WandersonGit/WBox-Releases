@@ -1,3 +1,11 @@
+## W.Box 1.0.67
+
+- Documentos ganha fundo liso e cabeçalho azul. Toque no ✓ à direita do título para finalizar a lista.
+- Data, listas salvas, conferência do texto, importação, cópia e PDF ficam em uma única linha no rodapé.
+- O calendário mostra o dia da semana e o número do dia. Toque para selecionar ou digitar uma data e confirme a alteração.
+
+Build Android: 4067 (ARM64).
+
 ## W.Box 1.0.66
 
 - Documentos agora abre a edição completa em um painel inferior com salvamento automático. Toque no lápis e arraste para baixo para fechar.
