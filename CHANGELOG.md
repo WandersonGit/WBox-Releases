@@ -1,3 +1,11 @@
+## W.Box 1.0.66
+
+- Documentos agora abre a edição completa em um painel inferior com salvamento automático. Toque no lápis e arraste para baixo para fechar.
+- Toque na embalagem para ajustar a quantidade e o tipo de caixa. A câmera no campo Placa permite ler a placa pela foto.
+- Use o calendário compacto do card para agendar ou toque nos números para selecionar várias cargas. As cargas agendadas mostram a data prevista.
+
+Build Android: 4066 (ARM64).
+
 ## W.Box 1.0.65
 
 - Documentos com cards compactos, miniaturas das placas, quatro indicadores e atalhos para importar, copiar, abrir o PDF e finalizar.
