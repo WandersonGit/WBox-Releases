@@ -1,3 +1,12 @@
+## W.Box 1.0.65
+
+- Documentos com cards compactos, miniaturas das placas, quatro indicadores e atalhos para importar, copiar, abrir o PDF e finalizar.
+- Menus de vidro com fundo desfocado para importar, alterar o laudo e editar, duplicar, cancelar ou excluir uma carga.
+- Produtos com a busca agrupada da Conferência e caixas em lista vertical colorida, sem abrir o teclado.
+- Busca de fornecedores com lista rolável acima do teclado.
+
+Build Android: 4065 (ARM64).
+
 ## W.Box 1.0.64
 
 - Cargas Salvas com cabeçalho compacto, botão de voltar independente e pesquisa separada.
