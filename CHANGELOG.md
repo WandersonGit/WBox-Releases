@@ -1,3 +1,11 @@
+## W.Box 1.0.64
+
+- Cargas Salvas com cabeçalho compacto, botão de voltar independente e pesquisa separada.
+- Cards claros ou escuros com faixa colorida, caminhão e horário à esquerda.
+- Placas em miniatura, totais e embalagens com quantidades alinhadas.
+
+Build Android: 4064 (ARM64).
+
 ## W.Box 1.0.63
 
 - A lista vertical de caixas voltou à Conferência, inclusive para trocar a embalagem de vários paletes agrupados. A Agenda mantém seu próprio seletor.
