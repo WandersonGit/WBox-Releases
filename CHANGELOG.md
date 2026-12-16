@@ -1,3 +1,11 @@
+## W.Box 1.0.70
+
+- Nova Carga reutiliza as sugestões de placas e fornecedores enquanto a janela está aberta.
+- Os dois campos de placa compartilham a mesma busca. As placas habituais aparecem sem recalcular produtos e motoristas.
+- A lista de fornecedores monta as linhas sob demanda e mantém o visual da versão anterior.
+
+Build Android: 4070 (ARM64).
+
 ## W.Box 1.0.69
 
 - Nova Carga identifica fornecedores cadastrados pela inicial e pela cor do cadastro.
