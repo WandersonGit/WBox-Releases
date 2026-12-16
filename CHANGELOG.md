@@ -1,3 +1,14 @@
+## W.Box 1.0.68
+
+- Nova Carga mostra os totais de atrasadas em vermelho e pendentes de hoje em azul.
+- A Agenda rápida permite buscar por placa ou fornecedor, consultar as próximas cargas e retomar uma conferência em andamento.
+- Ao criar uma carga ou atualizar seus dados, o app procura agendamentos de hoje e em atraso. Confirme o vínculo para importar as previsões ou continue sem vincular.
+- A segunda placa agora sugere veículos cadastrados. A leitura pela câmera permite conferir a placa reconhecida.
+- O campo CNPJ abre com teclado numérico e permite alternar para letras.
+- O seletor de produtos inclui a opção Quebrada.
+
+Build Android: 4068 (ARM64).
+
 ## W.Box 1.0.67
 
 - Documentos ganha fundo liso e cabeçalho azul. Toque no ✓ à direita do título para finalizar a lista.
