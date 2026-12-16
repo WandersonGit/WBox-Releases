@@ -1,3 +1,11 @@
+## W.Box 1.0.69
+
+- Nova Carga identifica fornecedores cadastrados pela inicial e pela cor do cadastro.
+- Nos dois campos, as placas cadastradas ocupam a largura da linha com texto centralizado. Placas antigas e Mercosul têm a mesma altura.
+- Sugestões exclusivas do histórico continuam em texto simples. A busca ignora hífens e evita placas repetidas.
+
+Build Android: 4069 (ARM64).
+
 ## W.Box 1.0.68
 
 - Nova Carga mostra os totais de atrasadas em vermelho e pendentes de hoje em azul.
