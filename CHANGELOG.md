@@ -1,3 +1,14 @@
+## W.Box 1.0.75
+
+- Acompanhe na tela inicial as conferências da equipe, inclusive as sem agendamento.
+- Toque no indicador de sincronização para ver pendências e tentar sincronizar novamente.
+- O sininho reúne novos agendamentos e cargas finalizadas. Escolha quais alertas receber.
+- Agenda e histórico processam as alterações após a primeira leitura.
+
+Para usar as novidades, publique as regras do Firestore da versão 1.0.75 e atualize a equipe. Os alertas com o aplicativo fechado dependem do serviço de envio e da permissão de notificações.
+
+Build Android: 4075 (ARM64).
+
 ## W.Box 1.0.74
 
 - A Agenda Geral e a lista de Nova Carga mostram as programações da equipe em tempo real. Qualquer membro pode conferir uma carga livre.
