@@ -1,3 +1,15 @@
+## W.Box 2.0.0
+
+- Deslize pelas suas conferências acima de Nova Carga. O contador indica a posição da carga selecionada. Toque para retomar ou segure para abrir a confirmação de exclusão.
+- Histórico, Agenda e Ferramentas ficam lado a lado. Os cadastros continuam em Ferramentas.
+- O carrossel abaixo dos atalhos mostra os demais conferentes, seus produtos e o progresso de cada carga.
+- O sininho agrupa avisos por dia e permite marcar todos como lidos. Calendário e caminhão identificam agendamentos e recebimentos.
+- Suas próprias ações ficam fora das notificações.
+
+A equipe pode manter as regras do Firestore da versão 1.0.76. Para receber avisos com o app fechado, atualize também o serviço de envio para 2.0.0.
+
+Build Android: 4077 (ARM64).
+
 ## W.Box 1.0.76
 
 - Deslize o card Em andamento para acompanhar as conferências da equipe, inclusive as pausadas e sem agendamento.
