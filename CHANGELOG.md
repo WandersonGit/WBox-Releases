@@ -1,3 +1,11 @@
+## W.Box 2.0.1
+
+- A tela inicial aproveita o espaço livre com botões maiores quando não há conferências abertas.
+- O tamanho dos atalhos e os espaços entre os blocos se ajustam suavemente quando os carrosséis aparecem ou somem.
+- O fundo ocupa a tela inteira. A versão fica no rodapé, logo acima da barra de navegação, mesmo ao rolar o conteúdo.
+
+Build Android: 4078 (ARM64).
+
 ## W.Box 2.0.0
 
 - Deslize pelas suas conferências acima de Nova Carga. O contador indica a posição da carga selecionada. Toque para retomar ou segure para abrir a confirmação de exclusão.
