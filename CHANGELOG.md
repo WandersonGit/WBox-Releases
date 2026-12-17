@@ -1,3 +1,14 @@
+## W.Box 1.0.76
+
+- Deslize o card Em andamento para acompanhar as conferências da equipe, inclusive as pausadas e sem agendamento.
+- Toque nos produtos para consultar a lista completa e as quantidades. A carga sai do carrossel quando é finalizada ou excluída.
+- Em Documentos, o editor agrupa as embalagens, destaca o tipo de caixa e mantém o salvamento automático.
+- A busca de fornecedor usa o mesmo padrão de Nova Carga, com iniciais coloridas para cadastrados e sugestões do histórico.
+
+Para o carrossel compartilhado, publique as regras do Firestore da versão 1.0.76 e atualize os aparelhos da equipe.
+
+Build Android: 4076 (ARM64).
+
 ## W.Box 1.0.75
 
 - Acompanhe na tela inicial as conferências da equipe, inclusive as sem agendamento.
