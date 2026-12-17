@@ -1,3 +1,12 @@
+## W.Box 1.0.74
+
+- A Agenda Geral e a lista de Nova Carga mostram as programações da equipe em tempo real. Qualquer membro pode conferir uma carga livre.
+- Quando outra pessoa recebe sua carga, ela sai das pendências e aparece em Recebidas. O histórico identifica quem conferiu.
+- Ao conectar à equipe, os agendamentos e o histórico locais anteriores são compartilhados automaticamente. Cópias iguais do histórico são identificadas pelo conteúdo. Os documentos fiscais permanecem locais.
+- Atualize todos os aparelhos e abra o app com internet para concluir a primeira sincronização.
+
+Build Android: 4074 (ARM64).
+
 ## W.Box 1.0.73
 
 - Agenda da equipe com filtros Geral e Individual, contadores compactos e nome de quem agendou.
