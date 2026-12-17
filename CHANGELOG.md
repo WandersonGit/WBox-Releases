@@ -1,3 +1,13 @@
+## W.Box 1.0.71
+
+- Cargas Salvas alinha as quantidades e permite expandir embalagens e produtos.
+- O resumo agrupa as caixas da empresa e do fornecedor com subtotais e separa os volumes.
+- O botão Desfazer fica na parte inferior por 2 segundos.
+- A cópia para WhatsApp limpa os espaços que quebravam o negrito.
+- Novas caixas elegíveis usam a empresa como padrão quando não existe uma escolha memorizada.
+
+Build Android: 4071 (ARM64).
+
 ## W.Box 1.0.70
 
 - Nova Carga reutiliza as sugestões de placas e fornecedores enquanto a janela está aberta.
