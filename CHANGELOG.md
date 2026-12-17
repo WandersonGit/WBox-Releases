@@ -1,3 +1,12 @@
+## W.Box 1.0.73
+
+- Agenda da equipe com filtros Geral e Individual, contadores compactos e nome de quem agendou.
+- Reserva online da carga para evitar que duas pessoas iniciem a mesma conferência.
+- Cargas Salvas abre em Individual. Toque no ícone de pessoa no cabeçalho para ver o histórico Geral da equipe.
+- Os registros anteriores permanecem locais. O compartilhamento exige as novas regras do Firestore.
+
+Build Android: 4073 (ARM64).
+
 ## W.Box 1.0.72
 
 - Crie sua equipe em Configurações > Minha equipe com sua conta Google.
