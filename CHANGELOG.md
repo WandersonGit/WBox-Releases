@@ -1,3 +1,12 @@
+## W.Box 1.0.72
+
+- Crie sua equipe em Configurações > Minha equipe com sua conta Google.
+- Convide conferentes e administradores por QR Code ou código de uso único, válido por 15 minutos.
+- Consulte os membros e veja quem está em conferência.
+- A Agenda e o Histórico continuam individuais nesta versão.
+
+Build Android: 4072 (ARM64).
+
 ## W.Box 1.0.71
 
 - Cargas Salvas alinha as quantidades e permite expandir embalagens e produtos.
