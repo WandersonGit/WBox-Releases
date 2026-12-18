@@ -1,3 +1,12 @@
+## W.Box 2.0.3
+
+- Os cards dos paletes mostram o total no topo, as cores das embalagens e um menu único de ações. As pilhas mostram o total do grupo e a quantidade por palete.
+- Produtos a granel aceitam peso total opcional em kg. Na opção “A granel na caixa”, as caixas entram na contagem sem multiplicar bandejas ou cumbucas.
+- O teclado numérico translúcido abre sobre a tela e mantém o botão de fechar palete no rodapé. Toque em Concluir para recolher o teclado.
+- Cargas salvas e em andamento exibem Resumo, Caixaria, Comparativo e Paletes com Produtos nessa ordem. O peso médio aparece em uma linha própria quando informado.
+
+Build Android: 4080 (ARM64).
+
 ## W.Box 2.0.1
 
 - A tela inicial aproveita o espaço livre com botões maiores quando não há conferências abertas.
