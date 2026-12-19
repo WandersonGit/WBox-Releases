@@ -89,8 +89,8 @@ Projeto autoral desenvolvido do zero, com auxílio do **ChatGPT (OpenAI)** e do 
 <!-- WBOX_LATEST_BEGIN -->
 ## Versão atual
 
-- **W.Box 2.0.3 (build 4080)**
-- [Baixar APK Android ARM64](https://github.com/WandersonGit/WBox-Releases/releases/tag/v2.0.3)
+- **W.Box 2.0.4 (build 4081)**
+- [Baixar APK Android ARM64](https://github.com/WandersonGit/WBox-Releases/releases/tag/v2.0.4)
 - [Todas as versões](https://github.com/WandersonGit/WBox-Releases/releases)
 
 <!-- WBOX_LATEST_END -->

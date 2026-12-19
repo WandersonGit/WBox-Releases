@@ -1,3 +1,12 @@
+## W.Box 2.0.4
+
+- Cargas Salvas mostra o peso informado ao lado do produto, com a unidade da pesagem. O peso a granel aparece em kg. Produtos sem pesagem ficam sem etiqueta de peso.
+- Ferramentas, Agenda e Cargas Salvas ganharam cabeçalhos compactos com ícones de vidro.
+- Na Agenda, alterne entre Geral e Individual ao lado da busca. Os filtros mantêm ícones e contadores, e o botão Agendar fica fora da lista de cargas.
+- No resumo da carga salva, os botões de pesagem e edição ficam no topo. Os contadores de paletes simples e mistos ficam dentro de Paletes com Produtos.
+
+Build Android: 4081 (ARM64).
+
 ## W.Box 2.0.3
 
 - Os cards dos paletes mostram o total no topo, as cores das embalagens e um menu único de ações. As pilhas mostram o total do grupo e a quantidade por palete.
