@@ -1,3 +1,12 @@
+## W.Box 2.0.5
+
+- Em Resumo da carga, toque nas duas setas para convidar um colega da equipe. Pelo sino, o destinatário pode assumir ou recusar e o remetente pode cancelar antes do aceite. Requer sincronização e regras de equipe atualizadas. Anexos fiscais permanecem privados e impedem o envio.
+- Conferências e cargas salvas ganharam cabeçalhos compactos. Empilhar fica à direita, separado do título.
+- Fornecedores, veículos, produtos e caixas têm busca expansível. Documentos mantém as cores originais e o botão de vidro.
+- Caixas ganhou fundo limpo, código e tara em destaque. Produtos tem novo ícone.
+
+Build Android: 4082 (ARM64).
+
 ## W.Box 2.0.4
 
 - Cargas Salvas mostra o peso informado ao lado do produto, com a unidade da pesagem. O peso a granel aparece em kg. Produtos sem pesagem ficam sem etiqueta de peso.
