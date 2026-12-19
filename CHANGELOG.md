@@ -1,3 +1,11 @@
+## W.Box 2.0.7
+
+- Cabeçalho da conferência no degradê de Nova Carga.
+- Painel de envio com destinatário e resumo da carga, e espera com fundo desfocado.
+- O aceite encerra a conferência pessoal de origem e aparece na tela e no sino de quem enviou. O acompanhamento é retomado após erro de conexão.
+
+Build Android: 4084 (ARM64).
+
 ## W.Box 2.0.6
 
 - A transferência mostra fornecedor, paletes e caixas antes da escolha do conferente. A equipe aparece em ordem alfabética, com iniciais.
