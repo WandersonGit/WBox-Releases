@@ -1,3 +1,11 @@
+## W.Box 2.0.6
+
+- A transferência mostra fornecedor, paletes e caixas antes da escolha do conferente. A equipe aparece em ordem alfabética, com iniciais.
+- No sino, o convite destaca quem enviou a carga, o total de paletes e caixas e os botões Recusar e Assumir.
+- Os painéis seguem o padrão de vidro do W.Box nos temas claro e escuro. O envio requer as regras de transferência da equipe no Firebase.
+
+Build Android: 4083 (ARM64).
+
 ## W.Box 2.0.5
 
 - Em Resumo da carga, toque nas duas setas para convidar um colega da equipe. Pelo sino, o destinatário pode assumir ou recusar e o remetente pode cancelar antes do aceite. Requer sincronização e regras de equipe atualizadas. Anexos fiscais permanecem privados e impedem o envio.
