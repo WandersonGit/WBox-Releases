@@ -1,3 +1,11 @@
+## W.Box 2.0.8
+
+- Segure o botão + por 1,5 segundo em uma conferência vazia para iniciar a Conferência rápida. O toque curto abre o fluxo habitual.
+- Lance produtos e embalagens por fornecedor, incluindo granel, unidades e litros. Toque em um card para revisar os lançamentos.
+- Informe o total de paletes físicos no fechamento, com detalhamento opcional de PBR e descartáveis. As caixas são somadas separadamente das outras embalagens. O total de paletes acompanha a carga na transferência, no histórico, na cópia e no PDF.
+
+Build Android: 4085 (ARM64).
+
 ## W.Box 2.0.7
 
 - Cabeçalho da conferência no degradê de Nova Carga.
