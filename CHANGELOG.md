@@ -1,3 +1,12 @@
+## W.Box 2.0.9
+
+- Segurar o + por meio segundo abre a conferência rápida, com retorno tátil de pressão longa.
+- Confirmar produto salva o lançamento e retorna à conferência. O resumo abre com Paletes e Caixas visíveis.
+- Toque em Paletes para informar ou editar o total a qualquer momento. O fechamento reaproveita o total já informado.
+- Cards de produtos usam as cores das caixas, agrupamento por fornecedor e quantidades com suas unidades.
+
+Build Android: 4086 (ARM64).
+
 ## W.Box 2.0.8
 
 - Segure o botão + por 1,5 segundo em uma conferência vazia para iniciar a Conferência rápida. O toque curto abre o fluxo habitual.
