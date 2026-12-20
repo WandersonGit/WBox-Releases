@@ -1,3 +1,11 @@
+## W.Box 2.0.10
+
+- Total de paletes abre diretamente os campos PBR e Descartáveis e soma as quantidades enquanto você digita.
+- Os cadastros de produtos e caixas ficam em Ferramentas.
+- Minha equipe permite editar o próprio nome de exibição, inclusive para o administrador. Requer a regra de edição do nome no Firestore.
+
+Build Android: 4087 (ARM64).
+
 ## W.Box 2.0.9
 
 - Segurar o + por meio segundo abre a conferência rápida, com retorno tátil de pressão longa.
