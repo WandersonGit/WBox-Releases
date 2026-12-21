@@ -1,3 +1,13 @@
+## W.Box 2.0.11
+
+- No Resumo da carga, o disquete ao lado de Transferir e Peso salva a conferência ou as alterações de uma carga em edição.
+- A conferência rápida ganhou o balão de paletes aprovado, com linhas PBR e Descartáveis, ícones coloridos e total atualizado durante a digitação.
+- Minha equipe, Backup e restauração, Atualizações e Sobre usam os cabeçalhos compactos do W.Box.
+- Administradores podem editar o nome e a foto da equipe pelo lápis no card. Os membros veem a foto sincronizada. Os botões Convidar membro e Salvar alterações ficaram compactos.
+- Para habilitar a edição da equipe, publique as regras completas do Firestore da versão 2.0.11.
+
+Build Android: 4088 (ARM64).
+
 ## W.Box 2.0.10
 
 - Total de paletes abre diretamente os campos PBR e Descartáveis e soma as quantidades enquanto você digita.
