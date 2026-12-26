@@ -1,3 +1,15 @@
+## W.Box 2.0.12
+
+- A cópia da conferência rápida mostra **Sem Paletes** ou as quantidades de **PBR e Descartáveis**. Cargas antigas que têm apenas o total continuam exibindo esse total.
+- O raio âmbar aparece com uma animação ao entrar na conferência rápida. Toque nele para voltar ao modo normal mantendo os lançamentos em Sem Palete e criando todos os PBR e descartáveis informados para distribuição manual, inclusive acima de 32.
+- Em **Editar carga → Embalagens**, cada linha tem uma lixeira, inclusive a última.
+- **Caixas** ganhou uma grade de três por linha. No **Cadastro de Produtos**, as variedades da mesma fruta ficam juntas e mantêm o traço de cor ao lado da miniatura.
+- Cada produto ou caixa aceita até três fotos da câmera ou da galeria. A primeira vira capa. Elas ficam no aparelho e entram no backup local.
+- O cadastro sugere nomes de frutas, verduras e legumes mesmo sem internet. As capas de referência são compartilhadas pelas variedades de cada família. Créditos em **Sobre → Créditos do catálogo**.
+- Esta versão usa as mesmas regras do Firestore da versão 2.0.11.
+
+Build Android: 4089 (ARM64).
+
 ## W.Box 2.0.11
 
 - No Resumo da carga, o disquete ao lado de Transferir e Peso salva a conferência ou as alterações de uma carga em edição.
