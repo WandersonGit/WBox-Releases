@@ -1,3 +1,13 @@
+## W.Box 2.0.13
+
+- O catálogo mostra fotos adicionadas por você. Removidas as capas automáticas.
+- O raio pulsa ao iniciar a conferência rápida e continua aceso enquanto ela estiver ativa.
+- A cópia para WhatsApp omite tipos de palete zerados e mantém “Sem Paletes” quando o total é zero.
+- Ao voltar ao modo normal, os paletes vazios consecutivos aparecem agrupados por tipo. Os produtos continuam em Sem Palete.
+- Use − e + junto da quantidade de caixas para ajustar um lançamento na conferência.
+
+Build Android: 4090 (ARM64).
+
 ## W.Box 2.0.12
 
 - A cópia da conferência rápida mostra **Sem Paletes** ou as quantidades de **PBR e Descartáveis**. Cargas antigas que têm apenas o total continuam exibindo esse total.
