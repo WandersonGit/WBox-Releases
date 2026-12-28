@@ -1,3 +1,11 @@
+## W.Box 2.0.14
+
+- O comparativo reconhece variedades pelo nome curto do catálogo, como NANICA e Banana Nanica, respeitando a embalagem e o calibre informados.
+- A conferência reúne Previsão, Observações, Tipagem e Empilhar em um menu de quatro ícones de vidro ao lado do caminhão. O contador de previsão permanece visível no cabeçalho.
+- Deslize para alternar ou adicionar fornecedores.
+
+Build Android: 4091 (ARM64).
+
 ## W.Box 2.0.13
 
 - O catálogo mostra fotos adicionadas por você. Removidas as capas automáticas.
