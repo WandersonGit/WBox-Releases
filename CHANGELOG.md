@@ -1,3 +1,11 @@
+## W.Box 2.0.15
+
+- Ajuste a quantidade com − e + na linha do produto incluído durante a montagem do palete ou dos volumes avulsos.
+- Copie o último recebimento direto da tela inicial ou toque no card para consultar o resumo por produto e embalagem.
+- Seriguela em caixa de isopor considera quatro bandejas por caixa. A granel permanece separado.
+
+Build Android: 4092 (ARM64).
+
 ## W.Box 2.0.14
 
 - O comparativo reconhece variedades pelo nome curto do catálogo, como NANICA e Banana Nanica, respeitando a embalagem e o calibre informados.
