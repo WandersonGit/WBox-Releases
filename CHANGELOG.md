@@ -1,3 +1,11 @@
+## W.Box 2.0.17
+
+- Exporte o resumo completo em PNG diretamente do card da carga salva.
+- Inclua cargas no final da lista de Documentos.
+- Na conferência, o botão + flutua e desaparece ao expandir o resumo. Menu horizontal acima da quantidade do palete.
+
+Build Android: 4094 (ARM64).
+
 ## W.Box 2.0.16
 
 - Botão + em área própria acima do resumo da conferência.
