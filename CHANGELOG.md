@@ -1,3 +1,11 @@
+## W.Box 2.0.16
+
+- Botão + em área própria acima do resumo da conferência.
+- Inclusão e edição de rota pelo card de Documentos.
+- Ao marcar Com laudo, escolha se deseja agendar. O agendamento exige os dados da carga e das embalagens; motorista é opcional.
+
+Build Android: 4093 (ARM64).
+
 ## W.Box 2.0.15
 
 - Ajuste a quantidade com − e + na linha do produto incluído durante a montagem do palete ou dos volumes avulsos.
