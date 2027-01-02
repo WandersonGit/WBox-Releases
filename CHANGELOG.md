@@ -1,3 +1,11 @@
+## W.Box 2.0.18
+
+- Toque em uma carga salva para abrir o resumo em pop-up.
+- Arraste o card da esquerda para a direita para editar a carga.
+- A imagem exportada do resumo omite a indicação de carga editada.
+
+Build Android: 4095 (ARM64).
+
 ## W.Box 2.0.17
 
 - Exporte o resumo completo em PNG diretamente do card da carga salva.
